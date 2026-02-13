@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine's Day My Love</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        overflow-x: hidden;
+        color: white;
+        text-align: center;
+    }
+
+    .container {
+        padding: 60px 20px;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    h1 {
+        font-size: 48px;
+        animation: slideDown 1.5s ease-in-out;
+    }
+
+    .link-btn {
+        display: inline-block;
+        padding: 15px 35px;
+        margin: 25px 0;
+        font-size: 20px;
+        background: white;
+        color: #ff4d6d;
+        border-radius: 40px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s ease;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .link-btn:hover {
+        transform: scale(1.1);
+        background: #ff4d6d;
+        color: white;
+    }
+
+    .note {
+        margin: 30px auto;
+        max-width: 700px;
+        background: rgba(255,255,255,0.15);
+        padding: 25px;
+        border-radius: 20px;
+        font-size: 15px;
+        font-weight: bold;
+        backdrop-filter: blur(10px);
+        line-height: 1.8;
+        animation: fadeIn 3s ease-in-out;
+    }
+
+    footer {
+        margin-top: 40px;
+        font-size: 18px;
+    }
+
+    /* Falling Hearts */
+    .heart {
+        position: fixed;
+        top: -10px;
+        color: white;
+        font-size: 20px;
+        animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+        to {
+            transform: translateY(100vh);
+        }
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+
+    @keyframes slideDown {
+        from {transform: translateY(-50px); opacity: 0;}
+        to {transform: translateY(0); opacity: 1;}
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>💖 Happy Valentine's Day My Love 💖</h1>
+
+    <a href="#" class="link-btn">From Rasogola ❤️</a>
+
+    <div class="note">
+        On this beautiful day, I just want to remind you how incredibly special you are to me.
+        You are not just my girlfriend, you are my happiness, my peace, and the most beautiful part of my life.
+        Every time I think about you, my heart feels lighter and my world feels brighter.
+        Your smile has the power to fix my worst days, and your voice is my favorite sound.
+        I’m so grateful for your love, your care, and the way you understand me even when I don’t say a word.
+        Thank you for being you — kind, strong, loving, and amazing in every way.
+        I promise to always respect you, support you, and stand by you no matter what.
+        Today and every day, I choose you. ❤️
+    </div>
+
+    <footer>Made with ❤️ by Rasogola</footer>
+</div>
+
+<!-- Romantic Background Music -->
+<audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Falling Hearts Script -->
+<script>
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+    heart.style.opacity = Math.random();
+    heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 5000);
+}
+
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
